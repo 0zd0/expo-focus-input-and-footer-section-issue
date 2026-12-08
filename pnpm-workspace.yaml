@@ -1,0 +1,6 @@
+packages:
+  - .
+
+patchedDependencies:
+  expo-modules-jsi: patches/expo-modules-jsi.patch
+  '@expo/cli': patches/@expo__cli.patch

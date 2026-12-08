@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "expo-focus-input-and-footer-section-issue",
+    "slug": "expo-focus-input-and-footer-section-issue",
+    "ios": {
+      "bundleIdentifier": "dev.expo.focusinputfootersectionissue"
+    },
+    "plugins": ["./plugins/with-disable-swift-sandbox"]
+  }
+}
